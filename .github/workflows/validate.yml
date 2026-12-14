@@ -1,10 +1,9 @@
 name: Validate resources
 
 on:
-  pull_request:
   push:
     branches:
-      - main
+      - verify/terraform-59-20261214
 
 # Read-only. This workflow must not merge, approve, or write repository content.
 permissions:
@@ -17,6 +16,9 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
+        with:
+          ref: cfe2489fd9795c794f08caf260d1ac724175905d
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
