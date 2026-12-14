@@ -151,32 +151,31 @@ Developers who need to configure servers or developer machines from a repository
 
 ## Terraform
 
-- Official Website: https://www.terraform.io/
+- Official Website: https://developer.hashicorp.com/terraform
 - Category: DevOps and Infrastructure
 - Type: Command-line tool
-- Pricing: Freemium
+- Pricing: Free to download and run the CLI; hosted HCP Terraform has separate free and paid plans
 - License: Business Source License 1.1 (source-available, not an OSI-approved open-source license)
 - Platforms: Windows, macOS, Linux
 - Documentation: https://developer.hashicorp.com/terraform/docs
 
 ### Description
 
-Terraform describes infrastructure in configuration files and applies that description through a provider such as AWS, Azure, or Google Cloud. Releases from 1.6.0 onward use the Business Source License 1.1. The source is public, and the license's additional use grant allows production use except for specified competing offerings. That is not an OSI-approved open-source license. HCP Terraform is a separate hosted product with paid tiers.
+Terraform describes infrastructure in configuration files and applies that description through a provider such as AWS, Azure, or Google Cloud. Current CLI releases are source-available under the Business Source License 1.1. The license permits most production use but restricts specified competing offerings.
 
 ### Key Features
 
 - Declarative configuration for cloud resources
 - Plan output before a change is applied
 - Providers for major clouds and other APIs
-- Source-available under BUSL 1.1, with paid HCP Terraform features
 
 ### Best For
 
-Developers describing cloud infrastructure in files, who have read the Business Source License limits that apply to their use.
+Teams that want to keep infrastructure settings in version control and review a plan before changing live resources.
 
 ### Last Verified
 
-2026-12-03
+2026-12-14
 
 ## Jenkins
 
